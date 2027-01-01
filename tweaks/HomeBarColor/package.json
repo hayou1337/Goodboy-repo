@@ -1,0 +1,16 @@
+{
+  "id": "com.hayou1337.homebarcolor",
+  "name": "HomeBar Color",
+  "version": "1.0.0",
+  "author": "hayou1337",
+  "section": "Home Screen",
+  "description": "Changes the Home Bar color on iOS. Controlled via jinsb toggle.",
+  "prefs": [
+    {
+      "key": "color",
+      "title": "Color (HEX)",
+      "kind": "text",
+      "default": "#FFFFFF"
+    }
+  ]
+}
