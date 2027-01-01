@@ -1,12 +1,8 @@
 {
-  "id": "com.johndie.iconshapes",
-  "name": "Icon Shapes",
+  "id": "com.hayou1337.iconshapes.noglare",
+  "name": "Icon Shapes No Glare",
   "version": "1.0.3",
-  "author": "Jond_ie",
+  "author": "hayou1337",
   "section": "Home Screen",
-  "description": "Cut your app icons to a circle, teardrop, cookie or one of six other shapes from Android. Folders and widgets stay as they are.",
-  "prefs": [
-    { "key": "shape", "title": "Shape", "kind": "choice", "default": "Stock", "options": ["Stock", "Circle", "Squircle", "4-Sided Cookie", "7-Sided Cookie", "Pebble", "Teardrop", "Arch", "Vessel", "Octagon"] },
-    { "key": "edge", "title": "Remove the Glass Edge", "kind": "switch", "default": false }
-  ]
+  "description": "Keeps stock iOS icon shapes and disables glass highlights via the jinsb toggle."
 }
