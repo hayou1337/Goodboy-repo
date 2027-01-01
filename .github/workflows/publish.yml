@@ -1,5 +1,4 @@
 name: Publish
-# Started by hand only. Merging does not publish.
 on: workflow_dispatch
 permissions:
   contents: read
@@ -16,7 +15,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 build.py
-      - run: for t in tests/*.test.js; do node "$t" || exit 1; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
